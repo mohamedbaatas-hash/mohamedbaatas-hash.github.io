@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Mohamed Baatas | Smart Contact Card</title>
+    <title>Mohammed BAATAS | Smart Contact Card</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -117,13 +117,13 @@
 
                 <!-- Name & Title -->
                 <h1 class="text-2xl font-extrabold tracking-tight text-white mb-1">
-                    Mohamed Baatas
+                    Mohammed BAATAS
                 </h1>
                 <p class="text-cyan-400 font-medium text-xs tracking-wide uppercase font-mono mb-2">
-                    Hydroinformatics Engineer
+                    Hydraulic &amp; Water Resources Engineer
                 </p>
                 <p class="text-slate-400 text-xs leading-relaxed max-w-xs mx-auto mb-5">
-                    Hydraulic Systems Modeling &bull; Embedded IoT &bull; Full-Stack Technical Software
+                    LARHYSS Research Lab (UMK Biskra) &bull; WaterFit v2.0 &bull; ORCID: 0009-0009-0916-542X
                 </p>
             </div>
 
@@ -155,13 +155,13 @@
                     </div>
                 </a>
 
-                <a href="mailto:mohamedbaatas@gmail.com" class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 transition">
+                <a href="mailto:mohamed_baatas@univ-biskra.dz" class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 transition">
                     <div class="w-7 h-7 rounded-lg bg-blue-500/10 text-blue-400 flex items-center justify-center">
                         <i data-lucide="mail" class="w-3.5 h-3.5"></i>
                     </div>
                     <div class="truncate">
-                        <div class="text-[10px] text-slate-400 font-mono">EMAIL</div>
-                        <div class="text-slate-200">Official</div>
+                        <div class="text-[10px] text-slate-400 font-mono">ACADEMIC</div>
+                        <div class="text-slate-200">University Mail</div>
                     </div>
                 </a>
 
@@ -191,12 +191,16 @@
                     <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-500 group-hover:text-cyan-400 transition"></i>
                 </a>
 
-                <div class="grid grid-cols-2 gap-2 text-xs">
-                    <a href="https://linkedin.com/in/mohamedbaatas" target="_blank" class="flex items-center justify-center gap-2 p-2.5 rounded-xl bg-slate-900/60 hover:bg-slate-800 border border-slate-800/80 text-slate-300 hover:text-white transition">
+                <div class="grid grid-cols-3 gap-2 text-xs">
+                    <a href="https://orcid.org/0009-0009-0916-542X" target="_blank" class="flex items-center justify-center gap-1.5 p-2.5 rounded-xl bg-slate-900/60 hover:bg-slate-800 border border-slate-800/80 text-slate-300 hover:text-white transition">
+                        <i data-lucide="book-open" class="w-3.5 h-3.5 text-cyan-400"></i>
+                        <span>ORCID</span>
+                    </a>
+                    <a href="https://linkedin.com/in/mohamedbaatas" target="_blank" class="flex items-center justify-center gap-1.5 p-2.5 rounded-xl bg-slate-900/60 hover:bg-slate-800 border border-slate-800/80 text-slate-300 hover:text-white transition">
                         <i data-lucide="linkedin" class="w-3.5 h-3.5 text-blue-400"></i>
                         <span>LinkedIn</span>
                     </a>
-                    <a href="https://github.com/mohamedbaatas-hash" target="_blank" class="flex items-center justify-center gap-2 p-2.5 rounded-xl bg-slate-900/60 hover:bg-slate-800 border border-slate-800/80 text-slate-300 hover:text-white transition">
+                    <a href="https://github.com/mohamedbaatas-hash" target="_blank" class="flex items-center justify-center gap-1.5 p-2.5 rounded-xl bg-slate-900/60 hover:bg-slate-800 border border-slate-800/80 text-slate-300 hover:text-white transition">
                         <i data-lucide="github" class="w-3.5 h-3.5 text-slate-200"></i>
                         <span>GitHub</span>
                     </a>
@@ -207,7 +211,7 @@
             <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-500">
                 <div class="flex items-center gap-1.5">
                     <i data-lucide="map-pin" class="w-3 h-3 text-slate-400"></i>
-                    <span>Algiers, Algeria</span>
+                    <span>Biskra / Algiers, Algeria</span>
                 </div>
                 <span>UTC+1 (CET)</span>
             </div>
@@ -238,14 +242,15 @@
 
         // Contact Information Object
         const CONTACT = {
-            firstName: "Mohamed",
-            lastName: "Baatas",
-            title: "Hydroinformatics Engineer",
-            org: "Water & Sanitation Systems",
+            firstName: "Mohammed",
+            lastName: "BAATAS",
+            title: "Hydraulic & Water Resources Engineer",
+            org: "Université Mohamed Khider Biskra — LARHYSS Research Lab",
             phonePrimary: "+213655748513",
-            phoneSecondary: "+213555395934",
+            academicEmail: "mohamed_baatas@univ-biskra.dz",
             email: "mohamedbaatas@gmail.com",
-            location: "Algiers, Algeria",
+            orcid: "https://orcid.org/0009-0009-0916-542X",
+            location: "Biskra / Algiers, Algeria",
             linkedin: "https://linkedin.com/in/mohamedbaatas",
             github: "https://github.com/mohamedbaatas-hash",
             telegram: "https://t.me/Fluidev",
@@ -262,13 +267,14 @@
                 `ORG:${CONTACT.org}`,
                 `TITLE:${CONTACT.title}`,
                 `TEL;TYPE=CELL,VOICE,PREF:${CONTACT.phonePrimary}`,
-                `TEL;TYPE=WORK,VOICE:${CONTACT.phoneSecondary}`,
-                `EMAIL;TYPE=PREF,INTERNET:${CONTACT.email}`,
+                `EMAIL;TYPE=WORK,PREF,INTERNET:${CONTACT.academicEmail}`,
+                `EMAIL;TYPE=HOME,INTERNET:${CONTACT.email}`,
                 `URL;TYPE=WORK:${CONTACT.url}`,
+                `URL;TYPE=ORCID:${CONTACT.orcid}`,
                 `URL;TYPE=LINKEDIN:${CONTACT.linkedin}`,
                 `URL;TYPE=GITHUB:${CONTACT.github}`,
-                `ADR;TYPE=WORK:;;;Algiers;;;Algeria`,
-                `NOTE:Hydroinformatics Engineer | Hydraulic Modeling (EPANET) | IoT Telemetry | Full-Stack Software`,
+                `ADR;TYPE=WORK:;;;Biskra;;;Algeria`,
+                `NOTE:Hydraulic & Water Resources Engineer | HydroTwin SCADA | WaterFit v2.0 | ORCID: 0009-0009-0916-542X`,
                 "END:VCARD"
             ];
 
