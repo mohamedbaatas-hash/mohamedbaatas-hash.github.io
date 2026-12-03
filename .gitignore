@@ -17,3 +17,10 @@ all_figma_components*
 android-hce-app*
 .agents*
 figma.html
+
+# Local private branding/sync dossiers & private academic CV (stay local on D:)
+STATUS.md
+MASTER_BRANDING_ROADMAP.md
+RESEARCHER_BRANDING_KIT.md
+MOHAMMED_BAATAS_CV_PROFILE.md
+Mohammed_Baatas_Academic_CV_UNIPD_PhD.html

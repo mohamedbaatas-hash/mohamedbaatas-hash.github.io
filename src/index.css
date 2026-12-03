@@ -115,19 +115,61 @@
   text-shadow: 0 0 25px rgba(56, 189, 248, 0.35);
 }
 
+/* Smooth Card Switch Crossfade-Slide Animations (Zero Layout Jump) */
+@keyframes stageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes cardSwitchNext {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes cardSwitchPrev {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-stage-enter {
+  animation: stageEnter 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-card-next {
+  animation: cardSwitchNext 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-card-prev {
+  animation: cardSwitchPrev 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
 /* Smooth 3-Stage Card Accordion & Morphing Transitions */
 .card-stage-transition {
   transition:
-    min-height 650ms cubic-bezier(0.22, 1, 0.36, 1),
-    max-height 650ms cubic-bezier(0.22, 1, 0.36, 1),
-    padding 600ms cubic-bezier(0.22, 1, 0.36, 1),
-    margin 600ms cubic-bezier(0.22, 1, 0.36, 1),
-    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
-    transform 650ms cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 450ms ease,
-    box-shadow 500ms ease,
-    background-color 500ms ease;
-  will-change: transform, min-height, max-height, opacity;
+    transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 280ms ease,
+    box-shadow 320ms ease,
+    background-color 280ms ease,
+    opacity 260ms ease;
+  will-change: transform, opacity;
 }
 
 .drawer-accordion {

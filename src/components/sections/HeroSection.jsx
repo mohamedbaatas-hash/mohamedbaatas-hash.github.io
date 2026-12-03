@@ -1,71 +1,25 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React from 'react';
 import {
   FileText,
   Mail,
   Github,
   Linkedin,
   Send,
+  BookOpen,
   ArrowDown,
   ArrowUpRight,
-  Camera,
   Sparkles,
   Award,
-  GraduationCap,
-  EyeOff,
-  Eye
+  GraduationCap
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { PERSONAL_DATA } from '../../data/portfolioData';
 
-const PHOTO_STORAGE_KEY = 'mohammed_baatas_portrait_v2';
-const PHOTO_VISIBILITY_KEY = 'mohammed_baatas_show_photo_v2';
 const DEFAULT_LAB_PHOTO = '/assets/mohammed-larhyss-lab.jpg';
 
 export function HeroSection() {
   const { i18n } = useTranslation();
   const isAr = i18n.language === 'ar';
-  const [photoDataUrl, setPhotoDataUrl] = useState(DEFAULT_LAB_PHOTO);
-  const [showPhoto, setShowPhoto] = useState(true);
-  const fileInputRef = useRef(null);
-
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem(PHOTO_STORAGE_KEY);
-      if (saved) setPhotoDataUrl(saved);
-      const savedVis = localStorage.getItem(PHOTO_VISIBILITY_KEY);
-      if (savedVis !== null) setShowPhoto(savedVis === 'true');
-    } catch {
-      // ignore storage errors
-    }
-  }, []);
-
-  const handlePhotoUpload = (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = () => {
-      const result = reader.result;
-      setPhotoDataUrl(result);
-      setShowPhoto(true);
-      try {
-        localStorage.setItem(PHOTO_STORAGE_KEY, result);
-        localStorage.setItem(PHOTO_VISIBILITY_KEY, 'true');
-      } catch {
-        // ignore quota errors
-      }
-    };
-    reader.readAsDataURL(file);
-  };
-
-  const togglePhotoVisibility = () => {
-    const next = !showPhoto;
-    setShowPhoto(next);
-    try {
-      localStorage.setItem(PHOTO_VISIBILITY_KEY, String(next));
-    } catch {
-      // ignore
-    }
-  };
 
   return (
     <section
@@ -92,75 +46,36 @@ export function HeroSection() {
           </p>
         </div>
 
-        {/* 2. LARHYSS Hydraulics Research Laboratory Snapshot Frame (Smart-Cropped to highlight Lab Glassware & Researcher) */}
-        {showPhoto ? (
-          <div className="relative group my-1">
-            <div className="w-72 sm:w-88 h-40 sm:h-44 rounded-2xl p-1 bg-gradient-to-tr from-sky-400 via-cyan-300 to-indigo-500 shadow-[0_0_45px_rgba(56,189,248,0.4)] relative">
-              <div className="w-full h-full rounded-[14px] overflow-hidden bg-slate-950 border border-white/30 relative">
-                {/* Smart crop focusing on upper-right (researcher + LARHYSS volumetric flasks, hiding lower-left cardboard boxes) */}
-                <img
-                  src={photoDataUrl}
-                  alt="Mohammed Baatas at LARHYSS Hydraulics Research Laboratory"
-                  className="w-full h-full object-cover object-[75%_18%] scale-[1.18] contrast-[1.06] brightness-[0.96]"
-                />
-                {/* Subtle Oceanic Blueprint Gradient Overlay for readable HUD badge */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#041028]/90 via-[#041028]/15 to-transparent pointer-events-none" />
+        {/* 2. LARHYSS Hydraulics Research Laboratory Snapshot Frame */}
+        <div className="relative my-1">
+          <div className="w-72 sm:w-88 h-40 sm:h-44 rounded-2xl p-1 bg-gradient-to-tr from-sky-400 via-cyan-300 to-indigo-500 shadow-[0_0_45px_rgba(56,189,248,0.4)] relative">
+            <div className="w-full h-full rounded-[14px] overflow-hidden bg-slate-950 border border-white/30 relative">
+              {/* Smart crop focusing on upper-right (researcher + LARHYSS volumetric flasks) */}
+              <img
+                src={DEFAULT_LAB_PHOTO}
+                alt="Mohammed BAATAS at LARHYSS Hydraulics Research Laboratory"
+                className="w-full h-full object-cover object-[75%_18%] scale-[1.18] contrast-[1.06] brightness-[0.96]"
+              />
+              {/* Subtle Oceanic Blueprint Gradient Overlay for readable HUD badge */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#041028]/90 via-[#041028]/15 to-transparent pointer-events-none" />
 
-                {/* Bottom Caption Inside Frame: LARHYSS Laboratory Credential */}
-                <div className="absolute bottom-2.5 inset-x-3 flex items-center justify-between gap-2 text-left rtl:text-right">
-                  <div>
-                    <span className="block font-mono text-[10px] font-extrabold uppercase tracking-wider text-sky-300">
-                      {isAr ? 'مخبر أبحاث الهيدروليك LARHYSS' : 'LARHYSS HYDRAULICS LAB'}
-                    </span>
-                    <span className="block font-sans text-[10px] text-slate-200/90">
-                      {isAr ? 'تحاليل المياه والهيدروليك — جامعة بسكرة' : 'Water & Hydro-Chemical Analysis • Univ. Biskra'}
-                    </span>
-                  </div>
-                  <span className="px-2 py-0.5 rounded-full bg-emerald-400/20 border border-emerald-400/40 text-emerald-300 font-mono text-[9px] font-bold shrink-0">
-                    M2 Researcher
+              {/* Bottom Caption Inside Frame: LARHYSS Laboratory Credential */}
+              <div className="absolute bottom-2.5 inset-x-3 flex items-center justify-between gap-2 text-left rtl:text-right">
+                <div>
+                  <span className="block font-mono text-[10px] font-extrabold uppercase tracking-wider text-sky-300">
+                    {isAr ? 'مخبر أبحاث الهيدروليك LARHYSS' : 'LARHYSS HYDRAULICS LAB'}
+                  </span>
+                  <span className="block font-sans text-[10px] text-slate-200/90">
+                    {isAr ? 'تحاليل المياه والهيدروليك — جامعة بسكرة' : 'Water & Hydro-Chemical Analysis • Univ. Biskra'}
                   </span>
                 </div>
-
-                {/* Hover Controls: Change Photo or Hide Frame */}
-                <div className="absolute inset-0 bg-slate-950/70 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2.5 px-3">
-                  <button
-                    type="button"
-                    onClick={() => fileInputRef.current?.click()}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-sky-400 text-slate-950 font-mono text-[10px] font-extrabold hover:bg-sky-300 transition-colors"
-                  >
-                    <Camera className="w-3.5 h-3.5" />
-                    <span>{isAr ? 'تغيير الصورة' : 'Change Photo'}</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={togglePhotoVisibility}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/15 text-white border border-white/25 font-mono text-[10px] font-semibold hover:bg-white/25 transition-colors"
-                  >
-                    <EyeOff className="w-3.5 h-3.5" />
-                    <span>{isAr ? 'إخفاء الصورة' : 'Hide Photo'}</span>
-                  </button>
-                </div>
-
-                <input
-                  ref={fileInputRef}
-                  type="file"
-                  accept="image/*"
-                  onChange={handlePhotoUpload}
-                  className="hidden"
-                />
+                <span className="px-2 py-0.5 rounded-full bg-emerald-400/20 border border-emerald-400/40 text-emerald-300 font-mono text-[9px] font-bold shrink-0">
+                  M2 Researcher
+                </span>
               </div>
             </div>
           </div>
-        ) : (
-          <button
-            type="button"
-            onClick={togglePhotoVisibility}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/15 border border-sky-300/30 font-mono text-[11px] text-sky-200 transition-colors"
-          >
-            <Eye className="w-3.5 h-3.5 text-sky-400" />
-            <span>{isAr ? 'إظهار صورة مخبر LARHYSS' : 'Show LARHYSS Lab Photo'}</span>
-          </button>
-        )}
+        </div>
 
         {/* 3. Translucent Cosmic Glass Bio Card */}
         <div className="max-w-3xl w-full rounded-3xl bg-slate-950/65 backdrop-blur-2xl border border-sky-400/35 shadow-[0_0_50px_rgba(6,24,68,0.8)] p-6 sm:p-8 text-center space-y-5">
@@ -177,6 +92,15 @@ export function HeroSection() {
               <Award className="w-3.5 h-3.5 text-amber-400" />
               {isAr ? 'المرتبة 1 — مسابقة الأمن الطاقوي' : '1st Place — Energy Security Competition'}
             </span>
+            <a
+              href={PERSONAL_DATA.socials.orcid}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/30 hover:bg-emerald-500/25 transition-colors"
+            >
+              <BookOpen className="w-3.5 h-3.5 text-emerald-400" />
+              <span>ORCID: {PERSONAL_DATA.orcid}</span>
+            </a>
           </div>
 
           {/* Concise Bio */}
@@ -213,6 +137,15 @@ export function HeroSection() {
       <div className="max-w-7xl mx-auto w-full pt-6 flex items-end justify-between relative z-10 text-xs font-mono text-slate-300">
         {/* Bottom-Left Social Icons */}
         <div className="flex items-center gap-2.5">
+          <a
+            href={PERSONAL_DATA.socials.orcid}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="p-2.5 rounded-full bg-slate-950/60 hover:bg-emerald-500/30 border border-white/20 text-white hover:text-emerald-300 backdrop-blur-md transition-all"
+            title={`ORCID: ${PERSONAL_DATA.orcid}`}
+          >
+            <BookOpen className="w-4 h-4" />
+          </a>
           <a
             href={PERSONAL_DATA.socials.linkedin}
             target="_blank"

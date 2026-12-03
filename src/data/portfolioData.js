@@ -4,29 +4,32 @@
  */
 
 export const PERSONAL_DATA = {
-  fullName: "Mohammed Baatas",
+  fullName: "Mohammed BAATAS",
   brand: "FluiDev",
   title: "Hydraulic & Water Resources Engineer",
   titleAr: "مهندس ري وموارد مائية",
   subtitle: "Pressurized Pipe Modeling • Urban Drainage • Hydroinformatics & Technical Tools",
   subtitleAr: "نمذجة الشبكات المضغوطة • الصرف الصحي والأمطار • البرمجيات الهندسية والأدوات التقنية",
   statusBadge: "ACADEMIC STATUS: MASTER 2 (M2) // OPERATIONAL",
-  statusBadgeAr: "الوضع الأكاديمي: طالب ماستر 2 // متاح للمشاريع والمنح",
+  statusBadgeAr: "الوضع الأكاديمي: طالب ماستر 2 // متاح للمشاريع والأبحاث",
   location: "Biskra / Algiers, Algeria",
   locationAr: "بسكرة / الجزائر العاصمة، الجزائر",
   coordinates: "LAT: 34.85°N / LON: 5.73°E // BISKRA",
   email: "mohamedbaatas@gmail.com",
   academicEmail: "mohamed_baatas@univ-biskra.dz",
-  phones: ["+213 655 47 85 13", "+213 555 39 59 34"],
+  orcid: "0009-0009-0916-542X",
+  phones: ["+213 655 74 85 13"],
   socials: {
+    orcid: "https://orcid.org/0009-0009-0916-542X",
     linkedin: "https://linkedin.com/in/mohamedbaatas",
     github: "https://github.com/mohamedbaatas-hash",
     telegram: "https://t.me/Fluidev",
     portfolio: "https://mohamedbaatas-hash.github.io"
   },
   cvUrl: "/Mohammed_Baatas_CV_ATS.html",
-  bio: "Hydraulic & Water Resources Engineer (currently pursuing Master 2) from Université Mohamed Khider Biskra. Specializes in municipal drinking water distribution networks, urban drainage, and hydraulic infrastructure dimensioning, alongside developing specialized engineering computation software (Avant Métré) and hydrochemical water quality platforms (WaterFit). Former President of the Bernoulli Scientific Club for Hydraulics.",
-  bioAr: "مهندس ري وموارد مائية (طالب سنة ثانية ماستر حالياً) خريج جامعة محمد خيضر بسكرة. متخصص في دراسة ونمذجة شبكات توزيع مياه الشرب، شبكات التطهير والصرف الصحي ومياه الأمطار، وحساب المنشآت الهيدروليكية، إلى جانب تطوير برمجيات الحساب الهندسي (Avant Métré) ومنصات الجودة الهيدروكيميائية (WaterFit). رئيس سابق للنادي العلمي برنولي للهيدروليك.",
+  cvPdfUrl: "/BAATAS_Mohammed_Curriculum_Vitae_English.pdf",
+  bio: "Hydraulic & Water Resources Engineer (currently pursuing Master 2) at Université Mohamed Khider Biskra (LARHYSS Research Laboratory). Specializes in municipal drinking water distribution networks, urban drainage, and hydraulic infrastructure dimensioning, alongside developing specialized engineering computation software (Avant Métré) and hydrochemical water quality platforms (WaterFit v2.0). Former President of the Bernoulli Scientific Club for Hydraulics.",
+  bioAr: "مهندس ري وموارد مائية (طالب سنة ثانية ماستر حالياً) بجامعة محمد خيضر بسكرة (مخبر أبحاث LARHYSS). متخصص في دراسة ونمذجة شبكات توزيع مياه الشرب، شبكات التطهير والصرف الصحي ومياه الأمطار، وحساب المنشآت الهيدروليكية، إلى جانب تطوير برمجيات الحساب الهندسي (Avant Métré) ومنصات الجودة الهيدروكيميائية (WaterFit v2.0). رئيس سابق للنادي العلمي برنولي للهيدروليك.",
   kpis: [
     { label: "EPANET 2.2", value: "Looped WDN", detail: "Numerical Hydraulic Modeling", labelAr: "نمذجة EPANET", detailAr: "محاكاة هيدروليكية دقيقة" },
     { label: "PC-SWMM", value: "Urban Runoff", detail: "Catchment & Sewer Drainage", labelAr: "نمذجة PC-SWMM", detailAr: "الصرف الصحي ومياه الأمطار" },
@@ -37,7 +40,7 @@ export const PERSONAL_DATA = {
 
 export const HYDRAULIC_STUDIES = [
   {
-    id: "water-distribution-network",
+    id: "water-supply-network",
     badge: "STUDY.01 // EPANET 2.2",
     title: "Municipal Drinking Water Distribution Network Design",
     titleAr: "دراسة وتصميم شبكة توزيع مياه الشرب لمدينة كاملة",
@@ -66,7 +69,7 @@ export const HYDRAULIC_STUDIES = [
     ]
   },
   {
-    id: "wastewater-stormwater-network",
+    id: "sewerage-drainage",
     badge: "STUDY.02 // PC-SWMM & CAD",
     title: "Urban Wastewater & Stormwater Drainage Network",
     titleAr: "دراسة وتصميم شبكة الصرف الصحي ومياه الأمطار",
@@ -95,7 +98,7 @@ export const HYDRAULIC_STUDIES = [
     ]
   },
   {
-    id: "water-storage-reservoir",
+    id: "water-reservoir",
     badge: "STUDY.03 // RESERVOIR DESIGN",
     title: "Municipal Water Storage Reservoir Dimensioning",
     titleAr: "مشروع دراسة وحساب سعات خزان مائي",
@@ -122,7 +125,7 @@ export const HYDRAULIC_STUDIES = [
     ]
   },
   {
-    id: "artesian-well-study",
+    id: "artesian-well",
     badge: "STUDY.04 // HYDROGEOLOGY",
     title: "Artesian Well & Hydrogeological Field Investigation",
     titleAr: "دراسة هيدروجيولوجية وميدانية لبئر ارتوازي",
@@ -174,24 +177,24 @@ export const FLUIDEV_SOFTWARE = [
   },
   {
     id: "waterfit",
-    badge: "FLUIDEV.02 // FULL-STACK",
-    title: "WaterFit Ecosystem",
-    subtitle: "Drinking Water Quality & Mineral Analysis Platform",
-    subtitleAr: "منظومة تحليل ومقارنة جودة ومكونات مياه الشرب",
+    badge: "FLUIDEV.02 // WATERFIT v2.0",
+    title: "WaterFit v2.0 Ecosystem",
+    subtitle: "Hydrochemical & Clinical Drinking Water Decision-Support Platform",
+    subtitleAr: "منظومة تحليل هيدروكيميائي وسريري لجودة مياه الشرب (WaterFit v2.0)",
     stack: ["Preact", "Capacitor", "Python (CustomTkinter)", "Firebase Firestore", "Tesseract.js OCR"],
-    description: "Multi-platform ecosystem developed to analyze, compare, and benchmark chemical mineral compositions (pH, TDS, Ca²⁺, Mg²⁺, Na⁺, NO₃⁻) of bottled and tap drinking waters.",
-    descriptionAr: "منظومة متكاملة (موبايل + برنامج إدارة مكتبي) لتحليل ومقارنة التركيب الكيميائي ونسب المعادن لمياه الشرب ومطابقتها مع المعايير الصحية.",
+    description: "Offline-first multi-platform ecosystem backed by a curated hydrochemical dataset of 54 Algerian bottled water brands (11 mineral parameters) and a deterministic 13-condition clinical decision engine calibrated to WHO, US EPA, and Algerian standards. ONDA software deposit dossier prepared; sole-author research manuscript in preparation (AQUA — IWA Publishing).",
+    descriptionAr: "منظومة أوفلاين متكاملة (PWA/أندرويد + برنامج إدارة مكتبي ببايثون) مبنية على قاعدة هيدروكيميائية منقّحة لـ 54 علامة مياه معبأة جزائرية ومحرك قرار سريري لـ 13 حالة صحية وفق معايير WHO وUS EPA والتشريع الجزائري. ملف إيداع ONDA جاهز ومقال علمي منفرد قيد التحضير لمجلة AQUA (IWA Publishing).",
     features: [
-      "Extracts mineral composition tables from bottle labels using optical character recognition (OCR) and barcode lookup.",
-      "Benchmarks hydrochemical profiles against World Health Organization (WHO) and EPA international guidelines.",
-      "Includes a Python desktop management portal connected to Firebase Firestore for database curation and mineral analysis."
+      "Evaluates 54 Algerian bottled water brands across 13 clinical suitability profiles (infant, hypertension, renal, stones, reflux) with 702/702 exact Python–JS verification parity.",
+      "Extracts mineral profiles (pH, TDS, Ca²⁺, Mg²⁺, Na⁺, NO₃⁻) via client-side OCR (Tesseract.js) alongside a reproducible Python hydrochemical pipeline (Piper, Gibbs, IBE%, US EPA HQ/HI).",
+      "Includes a Python/CustomTkinter curation console synced to Firebase Firestore with audited security rules; ONDA deposit dossier prepared."
     ],
     featuresAr: [
-      "استخراج جداول المعادن الكيميائية من ملصقات القوارير عبر التعرف الضوئي على النصوص (OCR) وقراءة الباركود.",
-      "مقارنة المؤشرات الهيدروكيميائية بمعايير منظمة الصحة العالمية (WHO) ووكالة EPA وتحديد ملاءمتها الصحية.",
-      "تطبيق مكتبي بلغة بايثون متصل بقاعدة Firestore السحابية لمراجعة وتوثيق قاعدة البيانات الهيدروكيميائية."
+      "تقييم 54 علامة مياه معبأة جزائرية عبر 13 حالة صحية وسريرية (الرضّع، ارتفاع الضغط، القصور الكلوي، الحصى، الارتجاع) بتطابق حسابي تام 702/702 بين Python وJavaScript.",
+      "استخراج جداول المعادن عبر OCR محلي (Tesseract.js) إلى جانب خط تحليل هيدروكيميائي قابل للتكرار (Piper، Gibbs، IBE%، US EPA HQ/HI).",
+      "تطبيق إدارة مكتبي ببايثون متصل بقاعدة Firebase Firestore بقواعد أمان مدقّقة، مع ملف إيداع ONDA جاهز."
     ],
-    impact: "Empowers informed consumer choices and bridges environmental water chemistry with digital health."
+    impact: "Bridges drinking water hydrochemistry with deterministic clinical decision support and reproducible research."
   },
   {
     id: "nfc-business-card",
@@ -285,10 +288,10 @@ export const SKILLS_CATEGORIES = [
     descriptionAr: "الجداول الحسابية المتقدمة، التوثيق الهندسي، والكفاءات اللغوية المعتمدة.",
     skills: [
       { name: "Microsoft Excel (Advanced)", detail: "Automated Hydraulic Spreadsheets & Quantity Takeoffs" },
-      { name: "English (Level B2)", detail: "CEFR Upper Intermediate / Working & Academic Proficiency" },
-      { name: "French (Fluent Technical)", detail: "Language of Professional Engineering Study in Algeria" },
+      { name: "English (CEFR Level B2)", detail: "Certified Upper-Intermediate — CEIL Univ. of Biskra (Oct 2026)" },
+      { name: "French (Fluent Technical)", detail: "Technical & Academic Engineering Proficiency" },
       { name: "Arabic (Native)", detail: "Mother Tongue / Professional Fluency" },
-      { name: "Huawei ICT Academy", detail: "Internet of Things (IoT Track) Accredited Coursework" }
+      { name: "Research Documentation (Zotero)", detail: "Organizing Committee Member — Documentary Research & Zotero Workshop (UMK Biskra, Feb 2024)" }
     ]
   }
 ];

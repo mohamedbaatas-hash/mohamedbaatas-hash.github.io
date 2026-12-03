@@ -54,8 +54,8 @@ export function TrajectorySection() {
             <line x1="30" y1="55" x2="350" y2="55" stroke="#38bdf8" strokeWidth="3" />
             {[
               { x: 55, lbl: 'L1–L3 B.Sc.', yr: '2022–2025', active: true },
-              { x: 190, lbl: 'M1 Hydraulics', yr: '2025', active: true },
-              { x: 325, lbl: 'M2 Water & Sanitation', yr: '2025–2026', active: true },
+              { x: 190, lbl: 'M1 Hydraulics', yr: '2025–2026', active: true },
+              { x: 325, lbl: 'M2 Water & Sanitation', yr: '2026–2027', active: true },
             ].map((st, i) => (
               <g key={i}>
                 <circle cx={st.x} cy="55" r="10" fill="#0284c7" stroke="#bae6fd" strokeWidth="2.5" />
@@ -207,26 +207,26 @@ export function TrajectorySection() {
       ),
     },
 
-    // 6. Programming, Huawei ICT IoT & Languages (Square Card: 4 cols x 1 row)
+    // 6. Programming, Academic Service & Languages (Square Card: 4 cols x 1 row)
     {
       id: 'coding-iot-languages',
       title: isAr
-        ? 'البرمجة، شهادة Huawei IoT، واللغات (English B2)'
-        : 'Programming, Huawei IoT Track & Languages (English B2)',
-      subtitle: 'Python • Java/Kotlin • Huawei ICT • CEFR B2',
+        ? 'البرمجة، النشاط الأكاديمي، واللغات (English B2)'
+        : 'Programming, Academic Service & Languages (English B2)',
+      subtitle: 'Python / PyQt6 • Java / Kotlin • Zotero • CEFR B2',
       badge: 'CODING & CERTIFICATIONS',
       summary: isAr
-        ? 'تطوير تطبيقات سطح المكتب والهاتف (Python, PyQt, Java/Android)، شهادة أكاديمية هواوي في إنترنت الأشياء (IoT)، ومستوى B2 في الإنجليزية.'
-        : 'Software development in Python/PyQt and Java/Kotlin, Huawei ICT Academy IoT coursework, and CEFR Level B2 English proficiency.',
-      tags: ['Python & PyQt', 'Java / Android HCE', 'Huawei ICT (IoT)', 'English B2'],
+        ? 'تطوير تطبيقات سطح المكتب والهاتف (Python, PyQt6, Java/Android)، عضوية اللجنة المنظمة لورشة Zotero (2024)، وشهادة CEIL مستوى B2 في الإنجليزية.'
+        : 'Software development in Python/PyQt6 and Java/Kotlin, Zotero bibliographic workshop organizing committee (2024), and CEIL-certified CEFR Level B2 English.',
+      tags: ['Python & PyQt6', 'Java / Android HCE', 'Zotero Workshop', 'CEIL English B2'],
       color: 'rose',
       shape: 'square',
       icon: <Globe2 className="w-3.5 h-3.5" />,
       detailsList: [
-        'English: Level B2 (CEFR Upper-Intermediate — Academic & Technical Proficiency)',
-        'French: Fluent Technical & Scientific Communication',
+        'English: CEFR Level B2 Certified (CEIL, Univ. of Biskra, Oct 29, 2026)',
+        'French: Technical & Academic Working Proficiency',
         'Arabic: Native Mother Tongue',
-        'Certification: Huawei ICT Academy — Internet of Things (IoT Track)',
+        'Academic Service: Organizing Committee Member — Documentary Research & Zotero Workshop (UMK Biskra, Feb 2024)',
         ...SKILLS_CATEGORIES[2].skills.map((s) => `${s.name}: ${s.detail}`),
       ],
       renderDiagram: () => (
@@ -246,7 +246,7 @@ export function TrajectorySection() {
             </div>
           </div>
           <div className="p-2.5 rounded-xl bg-white/5 border border-white/15 text-center text-[11px] text-sky-300 font-bold">
-            Huawei ICT Academy — Internet of Things (IoT Track)
+            CEIL English B2 (UMK Biskra) · Zotero Workshop Committee (2024)
           </div>
         </div>
       ),

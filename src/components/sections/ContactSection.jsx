@@ -7,7 +7,9 @@ import {
   Send,
   Linkedin,
   Github,
+  BookOpen,
   FileText,
+  Download,
   ArrowUpRight,
   Copy,
   Check,
@@ -125,27 +127,49 @@ export function ContactSection() {
             </div>
           </div>
 
-          {/* Prominent Full-Width ATS CV Download / View Button */}
-          <div className="pt-2">
+          {/* Prominent ATS CV Download / View Buttons */}
+          <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a
+              href={PERSONAL_DATA.cvPdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full py-4 px-5 rounded-2xl bg-gradient-to-r from-indigo-500 via-sky-500 to-cyan-400 hover:from-indigo-400 hover:to-cyan-300 text-slate-950 font-mono font-extrabold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-[0_0_35px_rgba(56,189,248,0.4)] transition-all hover:scale-[1.01]"
+            >
+              <Download className="w-4 h-4" />
+              <span>
+                {isAr
+                  ? 'تحميل السيرة الذاتية الرسمية (PDF)'
+                  : 'Download Official ATS CV (PDF)'}
+              </span>
+            </a>
             <a
               href={PERSONAL_DATA.cvUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-indigo-500 via-sky-500 to-cyan-400 hover:from-indigo-400 hover:to-cyan-300 text-slate-950 font-mono font-extrabold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2.5 shadow-[0_0_35px_rgba(56,189,248,0.4)] transition-all hover:scale-[1.01]"
+              className="w-full py-4 px-5 rounded-2xl bg-white/10 hover:bg-white/20 text-white border border-sky-400/35 font-mono font-bold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 transition-all hover:scale-[1.01]"
             >
-              <FileText className="w-4 h-4" />
+              <FileText className="w-4 h-4 text-sky-300" />
               <span>
                 {isAr
-                  ? 'فتح وتحميل السيرة الذاتية الرسمية المعتمدة (ATS CV — صفحة A4 واحدة)'
-                  : 'Open & Download Verified 1-Page ATS CV (A4 Format)'}
+                  ? 'معاينة النسخة التفاعلية (ATS HTML)'
+                  : 'View Interactive ATS CV (HTML)'}
               </span>
-              <ArrowUpRight className="w-4 h-4" />
+              <ArrowUpRight className="w-4 h-4 text-sky-300" />
             </a>
           </div>
 
           {/* Bottom Social Icons & Back to Top */}
           <div className="pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={PERSONAL_DATA.socials.orcid}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/30 border border-emerald-400/35 flex items-center gap-2 text-xs font-mono font-bold text-emerald-200 transition-colors"
+              >
+                <BookOpen className="w-4 h-4 text-emerald-400" />
+                <span>ORCID: {PERSONAL_DATA.orcid}</span>
+              </a>
               <a
                 href={PERSONAL_DATA.socials.linkedin}
                 target="_blank"

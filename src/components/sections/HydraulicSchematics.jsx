@@ -458,7 +458,7 @@ function ReservoirCrossSectionSchematic({ isAr }) {
       <div className="px-4 py-2.5 border-b border-slate-200/90 dark:border-slate-800/90 bg-white/90 dark:bg-[#0B101E]/90 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
         <div className="flex items-center gap-2">
           <span className="px-1.5 py-0.5 bg-blue-600 text-white dark:bg-sky-400 dark:text-slate-950 font-bold text-[10px]">
-            CAD // COUPÉ AA
+            CAD // COUPE A-A
           </span>
           <span className="font-semibold text-slate-800 dark:text-slate-200">
             {isAr ? 'مقطع الخزان والغرفة الهيدروليكية (Chambre des Vannes)' : 'RC RESERVOIR & HYDRAULIC CHAMBER SECTION'}
@@ -532,20 +532,20 @@ function ReservoirCrossSectionSchematic({ isAr }) {
             strokeWidth="3.5"
           />
           <circle cx="115" cy="68" r="4.5" className="fill-amber-400 stroke-slate-900" strokeWidth="1.5" />
-          <text x="25" y="50" className="fill-slate-700 dark:fill-slate-300 font-mono text-[8px] font-bold">
+          <text x="16" y="48" className="fill-slate-700 dark:fill-slate-300 font-mono text-[7.5px] font-bold">
             ADDUCTION DN250
           </text>
 
           {/* Right Pipe 1: Bellmouth Service Outlet (Distribution + Crépine) */}
           <polyline
-            points="325,132 325,155 440,155"
+            points="325,132 325,155 445,155"
             fill="none"
             className="stroke-emerald-600 dark:stroke-emerald-400"
             strokeWidth="4"
           />
           <polygon points="318,132 332,132 328,140 322,140" className="fill-emerald-500" />
-          <text x="440" y="147" textAnchor="end" className="fill-emerald-600 dark:fill-emerald-400 font-mono text-[8px] font-bold">
-            DISTRIBUTION + CRÉPINE DN300
+          <text x="454" y="147" textAnchor="end" className="fill-emerald-600 dark:fill-emerald-400 font-mono text-[7.2px] font-bold">
+            DISTR. + CRÉPINE DN300
           </text>
 
           {/* Right Pipe 2: Overflow Weir & Bottom Scour Drain (Trop-Plein & Vidange) */}
@@ -672,8 +672,8 @@ function ArtesianWellSchematic({ isAr }) {
           </text>
 
           <rect x="20" y="65" width="430" height="145" className="fill-sky-500/10 dark:fill-sky-400/5 stroke-slate-300 dark:stroke-slate-800" />
-          <text x="30" y="198" className="fill-blue-600 dark:fill-sky-400 font-mono text-[8px] font-bold">
-            CONFINED LIMESTONE / SANDSTONE AQUIFER (NAPPE CAPTIVE)
+          <text x="28" y="198" className="fill-blue-600 dark:fill-sky-400 font-mono text-[7.5px] font-bold">
+            CONFINED AQUIFER (NAPPE CAPTIVE)
           </text>
 
           {/* Static Piezometric Level (Niveau Statique NS) */}
@@ -690,7 +690,7 @@ function ArtesianWellSchematic({ isAr }) {
             strokeWidth="2.2"
           />
           <text x="442" y={step.coneY + 4} textAnchor="end" className="fill-amber-600 dark:fill-amber-400 font-mono text-[8px] font-bold">
-            DYNAMIC LEVEL (ND = {step.dynamicLvl}) // {step.drawdown}
+            ND = {step.dynamicLvl} ({step.drawdown})
           </text>
 
           {/* Outer Borehole Drilling Wall & Gravel Pack (Massif Filtrant) */}

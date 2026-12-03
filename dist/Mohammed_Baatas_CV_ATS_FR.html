@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed BAATAS — Curriculum Vitae (ATS Français)</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 8.5mm 11.5mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 7.95pt;
+      line-height: 1.23;
+      color: #0f172a;
+      background-color: #f1f5f9;
+      padding: 14px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 0 auto 10px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffffff;
+      padding: 8px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+    }
+
+    .toolbar span {
+      font-size: 12px;
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .print-btn {
+      background: #0f172a;
+      color: #ffffff;
+      border: none;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .print-btn:hover {
+      background: #0284c7;
+    }
+
+    .resume-paper {
+      width: 210mm;
+      max-width: 210mm;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 8.5mm 11.5mm;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 5px;
+      padding-bottom: 4.5px;
+      border-bottom: 1.4px solid #0f172a;
+    }
+
+    h1 {
+      font-size: 16pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #020617;
+      margin-bottom: 1.5px;
+    }
+
+    .subtitle {
+      font-size: 7.55pt;
+      font-weight: 700;
+      color: #0284c7;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 3px;
+    }
+
+    .contact-line {
+      font-size: 7.55pt;
+      color: #334155;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2px 6px;
+      line-height: 1.24;
+    }
+
+    .contact-line a {
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .sep {
+      color: #94a3b8;
+    }
+
+    section {
+      margin-bottom: 4.2px;
+    }
+
+    h2 {
+      font-size: 8.3pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #020617;
+      border-bottom: 1px solid #0f172a;
+      padding-bottom: 1px;
+      margin-bottom: 2.4px;
+    }
+
+    p.summary-text {
+      font-size: 7.8pt;
+      color: #1e293b;
+      text-align: justify;
+      line-height: 1.23;
+    }
+
+    .entry {
+      margin-bottom: 2.8px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 7.9pt;
+    }
+
+    .inst {
+      font-size: 7.7pt;
+      font-style: italic;
+      color: #334155;
+    }
+
+    .date {
+      font-size: 7.55pt;
+      font-weight: 600;
+      color: #0f172a;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    ul {
+      margin: 1px 0 2px 13px;
+      padding: 0;
+    }
+
+    li {
+      font-size: 7.65pt;
+      color: #1e293b;
+      line-height: 1.21;
+      margin-bottom: 1px;
+    }
+
+    .skill-group {
+      font-size: 7.65pt;
+      color: #1e293b;
+      line-height: 1.22;
+      margin-bottom: 1.4px;
+    }
+
+    .skill-group strong {
+      color: #020617;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .resume-paper {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>Mohammed BAATAS — CV ATS Officiel (Français · 1 Page A4)</span>
+    <button class="print-btn" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
+  </div>
+
+  <div class="resume-paper">
+    <header>
+      <h1>Mohammed BAATAS</h1>
+      <div class="subtitle">Ingénieur en Hydraulique &amp; Ressources en Eau · Développeur SCADA &amp; Jumeau Numérique · Laboratoire LARHYSS</div>
+      <div class="contact-line">
+        <span>Biskra / Alger, Algérie</span>
+        <span class="sep">|</span>
+        <span>+213 655 74 85 13</span>
+        <span class="sep">|</span>
+        <span><a href="mailto:mohamed_baatas@univ-biskra.dz">mohamed_baatas@univ-biskra.dz</a></span>
+        <span class="sep">|</span>
+        <span><a href="mailto:mohamedbaatas@gmail.com">mohamedbaatas@gmail.com</a></span>
+      </div>
+      <div class="contact-line" style="margin-top: 1.5px;">
+        <span>ORCID : <a href="https://orcid.org/0009-0009-0916-542X" target="_blank" rel="noopener noreferrer">0009-0009-0916-542X</a></span>
+        <span class="sep">|</span>
+        <span><a href="https://www.linkedin.com/in/mohamedbaatas" target="_blank" rel="noopener noreferrer">linkedin.com/in/mohamedbaatas</a></span>
+        <span class="sep">|</span>
+        <span><a href="https://github.com/mohamedbaatas-hash" target="_blank" rel="noopener noreferrer">github.com/mohamedbaatas-hash</a></span>
+        <span class="sep">|</span>
+        <span><a href="https://mohamedbaatas-hash.github.io" target="_blank" rel="noopener noreferrer">mohamedbaatas-hash.github.io</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profil Académique &amp; Axes de Recherche</h2>
+      <p class="summary-text">
+        Étudiant en <strong>Master 2 (diplôme prévu juillet 2027)</strong> en <em>Gestion et Ingénierie des Services des Eaux et d'Assainissement</em> à l'Université Mohamed Khider de Biskra (Licence en Hydraulique, 2025). Combine la modélisation hydraulique (<strong>EPANET 2.2</strong>, <strong>PC-SWMM</strong>, AutoCAD, SIG) et les travaux de laboratoire hydrochimique (<strong>Laboratoire LARHYSS</strong>) avec l'architecture SCADA industrielle (<strong>ANSI/ISA-101 &amp; 18.2</strong>), <strong>Python/PyQt6</strong> et les capteurs logiciels informés par la physique pour les infrastructures hydriques municipales.
+      </p>
+    </section>
+
+    <section>
+      <h2>Formation Académique</h2>
+      <div class="entry">
+        <div class="row">
+          <span><strong>Master en Gestion et Ingénierie des Services des Eaux et d'Assainissement</strong> (Master 2 en cours)</span>
+          <span class="date">Oct 2025 – Juil 2027 (Prév.)</span>
+        </div>
+        <div class="row">
+          <span class="inst">Université Mohamed Khider de Biskra, Algérie — Dép. de Génie Civil et d'Hydraulique (Lab. LARHYSS)</span>
+          <span class="date">Moy. M1 : 13,40/20 (60 ECTS)</span>
+        </div>
+        <ul>
+          <li><strong>Parcours Mémoire-Startup (Arrêté 1275) :</strong> <em>Système Intelligent de Gestion de STEP – Cas d'El Kantara (Biskra)</em>, dirigé par Pr. Toufik Masmoudi avec campagne d'échantillonnage 14 paramètres (LARHYSS / CRSTRA).</li>
+          <li><strong>Axes principaux :</strong> Gestion des réseaux urbains d'AEP, cinétique d'épuration des eaux usées municipales, efficacité énergétique du pompage et gestion patrimoniale hydraulique.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span><strong>Licence Académique en Hydraulique</strong> — Recrutement National (180 ECTS)</span>
+          <span class="date">Sep 2022 – Juil 2025</span>
+        </div>
+        <div class="row">
+          <span class="inst">Université Mohamed Khider de Biskra, Algérie</span>
+        </div>
+        <ul>
+          <li>Mécanique des fluides, hydraulique en charge et à surface libre, hydrologie de surface, hydrogéologie, barrages et métré.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Compétences Techniques &amp; Numériques</h2>
+      <div class="skill-group">
+        <strong>Modélisation &amp; Génie Hydraulique :</strong> EPANET 2.2, PC-SWMM, conduites sous pression (Hazen-Williams, Darcy-Weisbach), réseaux d'AEP, assainissement urbain et pluvial, dimensionnement de réservoirs, stations de pompage (HMT, NPSH), métré et avant-métré (DQE).
+      </div>
+      <div class="skill-group">
+        <strong>SCADA Industriel &amp; Systèmes Embarqués :</strong> IHM ANSI/ISA-101.01, gestion d'alarmes ANSI/ISA-18.2, bus télémétrique découplé TCP / NDJSON, Modbus TCP/IP, historien SQLite, contrôle par capteurs Arduino / ESP32.
+      </div>
+      <div class="skill-group">
+        <strong>Programmation, Science des Données &amp; SIG :</strong> Python 3.11+ (PyQt6, PyQtGraph, NumPy, SciPy, Pandas, Scikit-Learn, CustomTkinter), JavaScript / React / Preact / Capacitor, SQLite, Firebase Firestore, AutoCAD, ArcGIS, QGIS.
+      </div>
+    </section>
+
+    <section>
+      <h2>Logiciels d'Ingénierie &amp; Productions Scientifiques</h2>
+      <div class="entry">
+        <div class="row">
+          <span><strong>HydroTwin SCADA — Plateforme Modulaire de Supervision SCADA &amp; IA pour STEP</strong></span>
+          <span class="date">Python 3.11+ / PyQt6 / TCP / Scikit-Learn</span>
+        </div>
+        <ul>
+          <li>Architecture industrielle découplée en deux applications (Simulateur terrain/API &harr; Bus TCP 1 Hz port 5050 avec chien de garde <code>COMM LOSS</code> 3,5 s &harr; IHM salle de contrôle ISA-101) couvrant <strong>11 filières STEP</strong> et <strong>26 opérations unitaires modulaires</strong>.</li>
+          <li>Assistant de mise en service en 4 étapes, cycle d'alarmes ISA-18.2 (P1/P2/P3, mise en veille 4 h), LIMS et capteur logiciel auxiliaire informé par la physique (DBO<sub>5</sub> &le; 0,85 &times; DCO, capteurs physiques en ligne uniquement, test de dérive KS) ; dépôt PI ONDA conjoint prévu.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span><strong>WaterFit v2.0 — Plateforme Hydrochimique &amp; Clinique d'Aide à la Décision (Eau Potable)</strong></span>
+          <span class="date">Preact / Capacitor / Python / Firestore</span>
+        </div>
+        <ul>
+          <li>Base de données curatée de <strong>54 marques algériennes d'eau embouteillée</strong> (11 paramètres minéraux) et moteur d'aptitude clinique déterministe sur <strong>13 profils de santé</strong> (normes OMS, US EPA et algériennes) en PWA/Android hors-ligne (OCR Tesseract.js) et console Python/CustomTkinter synchronisée via Firebase Firestore (règles de sécurité auditées).</li>
+          <li>Pipeline hydrochimique reproductible en Python (Piper, Gibbs, IBE%, US EPA HQ/HI ; parité <strong>702/702</strong> Python–JS) ; dossier de dépôt <strong>ONDA</strong> préparé ; manuscrit scientifique (auteur unique) <em>en préparation</em> pour <em>AQUA — IWA Publishing</em> (évaluation SUS bilingue en cours).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row">
+          <span><strong>Avant Métré — Logiciel de Métré &amp; Calcul de Quantités (Génie Civil &amp; Hydraulique)</strong></span>
+          <span class="date">Python / PyQt6 / SQLite</span>
+        </div>
+        <ul>
+          <li>Automatisation des calculs de terrassement en tranchée, lit de pose, déblais/remblais et cubatures de béton pour l'édition de devis quantitatifs estimatifs (DQE / Avant-Métré).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Études Hydrauliques Académiques &amp; de Terrain</h2>
+      <div class="entry">
+        <div class="row">
+          <span><strong>Conception d'un Réseau d'Alimentation en Eau Potable (EPANET 2.2)</strong></span>
+          <span class="date">Étude de Conception</span>
+        </div>
+        <ul>
+          <li>Projection démographique, équilibrage de réseau maillé (1,5–4,5 bar), calcul des pertes de charge (Hazen-Williams), dimensionnement des conduites et réducteurs de pression (PRV).</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span><strong>Assainissement Urbain &amp; Pluvial, Réservoir de Stockage &amp; Forage Artésien</strong></span>
+          <span class="date">PC-SWMM / AutoCAD / Terrain</span>
+        </div>
+        <ul>
+          <li>Hydrogrammes par méthode rationnelle, dimensionnement gravitaire garantissant l'autocurage (0,6–3,0 m/s), profils en long sous AutoCAD ; calcul des réserves d'équilibre et d'incendie ; interprétation d'essais de pompage par paliers (HMT / NPSH).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Leadership, Distinctions, Certifications &amp; Langues</h2>
+      <div class="entry">
+        <div class="row">
+          <span><strong>Président — Club Scientifique Bernoulli d'Hydraulique</strong> (UMK Biskra · équipe technique de 14 membres)</span>
+          <span class="date">2023 – 2025</span>
+        </div>
+        <ul>
+          <li>Organisation d'ateliers pratiques EPANET et SIG entre pairs, et coordination de visites techniques vers des barrages et STEP municipales régionales.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span><strong>1er Prix — Compétition d'Été : Sécurité Énergétique</strong> (Club AutOptimus Robotique &amp; Automatisation)</span>
+          <span class="date">2023</span>
+        </div>
+        <ul>
+          <li>Premier prix pour la conception d'un système automatisé d'efficacité énergétique à base de capteurs Arduino/ESP32 et logique embarquée.</li>
+        </ul>
+      </div>
+      <div class="skill-group" style="margin-top: 2px;">
+        <strong>Certifications &amp; Engagement Académique :</strong> Certificat d'Anglais CEIL Niveau B2 (29 oct. 2026, Univ. de Biskra) · Attestation de Formation Complémentaire (Univ. de Biskra, 2026) · Membre du comité d'organisation, <em>Atelier Recherche Documentaire &amp; Gestion Bibliographique Zotero</em> (UMK Biskra, fév. 2024).
+      </div>
+      <div class="skill-group">
+        <strong>Langues :</strong> Arabe (Langue maternelle) · Anglais (Certifié CECR B2 — Niveau recherche universitaire) · Français (Maîtrise technique et académique).
+      </div>
+    </section>
+  </div>
+</body>
+</html>

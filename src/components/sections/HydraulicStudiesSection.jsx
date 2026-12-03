@@ -27,7 +27,7 @@ const STUDY_META = {
   },
   'artesian-well': {
     color: 'amber',
-    shape: ' {square}', // 3 cols x 1 row -> handled below
+    shape: 'square',
     icon: <Compass className="w-3.5 h-3.5" />,
   },
 };

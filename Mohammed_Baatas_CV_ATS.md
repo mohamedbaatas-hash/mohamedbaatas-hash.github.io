@@ -1,78 +1,58 @@
-# Mohammed Baatas
-**Hydraulic & Water Resources Engineer**  
-Biskra / Algiers, Algeria • +213 655 47 85 13 / +213 555 39 59 34 • mohamedbaatas@gmail.com • mohamed_baatas@univ-biskra.dz  
-linkedin.com/in/mohamedbaatas • github.com/mohamedbaatas-hash • mohamedbaatas-hash.github.io
+# Mohammed BAATAS
+**Hydraulic & Water Resources Engineer · Industrial SCADA & Digital Twin Developer · LARHYSS Lab**  
+Biskra / Algiers, Algeria | +213 655 74 85 13 | mohamed_baatas@univ-biskra.dz | mohamedbaatas@gmail.com  
+ORCID: 0009-0009-0916-542X | linkedin.com/in/mohamedbaatas | github.com/mohamedbaatas-hash | mohamedbaatas-hash.github.io
 
 ---
 
-## ACADEMIC PROFILE & OBJECTIVES
-Graduate engineer in **Hydraulics & Water Resources** (currently Master 2) at Université Mohamed Khider Biskra. Solid academic foundation in pressurized pipe mechanics, open-channel flow, urban drainage, and modeling with **EPANET** and **PC-SWMM**. Combines water infrastructure engineering with scientific programming in **Python** to develop automated calculation tools (Avant Métré) and water quality systems (WaterFit). Former President of the Bernoulli Scientific Club for Hydraulics. Applying for graduate studies in Italy to deepen research in sustainable urban hydrology, hydraulic network resilience, and water infrastructure management.
+## ACADEMIC PROFILE & RESEARCH FOCUS
+Master's candidate in *Water & Sanitation Services Management and Engineering* (**Master 2, expected July 2027**) at Mohamed Khider University of Biskra (B.S. in Hydraulic Engineering, 2025). Combines numerical hydraulic modeling (**EPANET 2.2**, **PC-SWMM**, AutoCAD, GIS) and hydrochemical laboratory work (**LARHYSS Research Laboratory**) with modular industrial SCADA architecture (**ANSI/ISA-101 & 18.2**), **Python/PyQt6**, and physics-informed soft-sensing for arid-region and municipal water infrastructure.
 
 ---
 
 ## EDUCATION
 
-**Master of Science (M.S.) in Water & Sanitation Services Engineering** *(Currently M2)*  
-*Université Mohamed Khider — Biskra, Algeria* | **2025 – Present**
-* Specialization: Drinking water network management, urban sanitation systems, pumping efficiency, and utility asset optimization.
+**Master of Science (M.S.) in Water & Sanitation Services Management and Engineering** *(M2 Ongoing)* | **Oct 2025 – Jul 2027 (Exp.)**  
+*Mohamed Khider University of Biskra, Algeria (LARHYSS Lab)* | *M1 Avg: 13.40/20 (60 ECTS)*
+* **Arrêté 1275 Startup-Thesis Track:** *Intelligent System for WWTP Management – Case of El Kantara (Biskra)*, supervised by Pr. Toufik Masmoudi alongside a 14-parameter field/lab water-quality campaign (LARHYSS / CRSTRA).
+* **Core Focus:** Urban drinking water distribution management, municipal wastewater treatment kinetics, pumping energy efficiency, and hydraulic asset management.
 
-**Bachelor of Science (B.S.) in Hydraulic Engineering** *(National Recruitment Track)*  
-*Université Mohamed Khider — Biskra, Algeria* | **Graduated: 2025**
-* National competitive cohort: Fluid Mechanics, Pressurized Hydraulics, Open Channel Flow, Surface Hydrology, and Quantity Takeoff (Métré).
+**Bachelor of Science (B.S.) in Hydraulic Engineering** *(National Recruitment Track, 180 ECTS)* | **Sep 2022 – Jul 2025**  
+*Mohamed Khider University of Biskra, Algeria*
+* Fluid Mechanics, Pressurized & Open-Channel Hydraulics, Surface Hydrology, Hydrogeology, Dams, and Quantity Takeoff (Métré).
 
 ---
 
 ## TECHNICAL & COMPUTATIONAL SKILLS
-
-* **Hydraulic Modeling & Engineering:** EPANET 2.2, PC-SWMM, Pressurized Pipe Hydraulics (Hazen-Williams, Darcy-Weisbach), Water Distribution Networks (AEP), Sewerage & Drainage, Water Reservoirs, Pump Sizing (HMT, NPSH).
-* **CAD & GIS Geospatial Tools:** AutoCAD (Hydraulic Plan Layouts, Pipe Profiles & Ground Alignment), ArcGIS, QGIS, DEM Elevation Analysis, Catchment Delineation.
-* **Scientific Programming & Tooling:** Python (NumPy, Scientific Scripts, Automation), PyQt (GUI Development), Java, Android (Kotlin / NFC HCE), SQLite, HTML/CSS.
-* **Productivity:** Microsoft Excel (Advanced Hydraulic Spreadsheets & Quantity Takeoff), Word, PowerPoint.
+* **Hydraulic Modeling & Civil Engineering:** EPANET 2.2, PC-SWMM, Pressurized Pipe Hydraulics (Hazen-Williams, Darcy-Weisbach), Water Distribution Networks (AEP), Sewerage & Stormwater Drainage, Reservoir Sizing, Pump Sizing (HMT, NPSH), Quantity Takeoff (BOQ / Métré).
+* **Industrial SCADA & Embedded Systems:** ANSI/ISA-101.01 HMI, ANSI/ISA-18.2 Alarm Management, Decoupled TCP / NDJSON Telemetry Bus, Modbus TCP/IP, SQLite Historian, Arduino / ESP32 Sensor Control.
+* **Programming, Data Science & GIS:** Python 3.11+ (PyQt6, PyQtGraph, NumPy, SciPy, Pandas, Scikit-Learn, CustomTkinter), JavaScript / React / Preact / Capacitor, SQLite, Firebase Firestore, AutoCAD, ArcGIS, QGIS.
 
 ---
 
-## ACADEMIC & FIELD ENGINEERING PROJECTS
+## FLAGSHIP ENGINEERING SOFTWARE & RESEARCH OUTPUTS
 
-**Comprehensive Drinking Water Distribution Network Design** | *Academic Design Project*
-* Conducted an end-to-end municipal water distribution study: evaluated demographic growth, projected peak demands, and allocated nodal consumption.
-* Built looped network model in **EPANET**; calculated head loss gradients, velocities, and nodal pressures; sized pipelines and regulation valves.
+**HydroTwin SCADA — Universal Modular WWTP SCADA & AI Management Platform** | *Python 3.11+ / PyQt6 / TCP / Scikit-Learn*
+* Architected decoupled two-app industrial platform (Field/PLC Digital Twin Simulator <-> 1 Hz TCP Bus Port 5050 with 3.5s `COMM LOSS` watchdog <-> ISA-101 Control Room HMI) covering **11 WWTP technologies** and **26 modular unit operations**.
+* Implemented 4-step Site Commissioning Wizard, ISA-18.2 alarm lifecycle (P1/P2/P3, 4h shelving), LIMS, and auxiliary physics-informed soft-sensor (`BOD5 <= 0.85 × COD`, online physical sensors only, KS drift check); joint ONDA IP planned.
 
-**Urban Sewerage & Stormwater Drainage Network** | *Academic Design Project*
-* Calculated catchment runoff hydrographs and peak flows; sized gravity pipes and verified self-cleansing velocity criteria (0.6–3.0 m/s).
-* Drafted execution layouts, manhole placements, and longitudinal invert slope profiles in **AutoCAD**.
+**WaterFit v2.0 — Hydrochemical & Clinical Drinking Water Decision-Support Platform** | *Preact / Capacitor / Python / Firestore*
+* Curated **54 Algerian bottled water brands** (11 mineral parameters) and built a deterministic **13-condition clinical suitability engine** (WHO, US EPA & Algerian standards) across an offline-first PWA/Android app (Tesseract.js OCR) and Python/CustomTkinter admin console synced via Firebase Firestore (audited security rules).
+* Developed reproducible Python hydrochemical pipeline (Piper, Gibbs, IBE%, US EPA HQ/HI; **702/702** Python–JS parity); **ONDA** copyright deposit dossier prepared; sole-author manuscript *in preparation* for *AQUA — IWA Publishing* (bilingual SUS study ongoing).
 
-**Municipal Water Storage Reservoir Dimensioning** | *Hydraulic Sizing Project*
-* Calculated regulation, operational, and fire-fighting storage capacities; dimensioned intake pipes, bellmouth conduits, overflow weirs, and drains.
-
-**Artesian Well & Hydrogeological Field Investigation** | *Field Technical Study*
-* Participated in evaluating aquifer productivity and borehole characteristics; analyzed pumping test drawdowns to specify pump head and flow ratings.
+**Avant Métré — Civil & Hydraulic Quantity Takeoff Software** | *Python / PyQt6 / SQLite*
+* Automated earthwork trenching, pipe bedding cut/fill, and structural concrete volume calculations for civil and hydraulic infrastructure Bills of Quantities (BOQs / Avant-Métré).
 
 ---
 
-## ENGINEERING SOFTWARE & TOOLS DEVELOPED
-
-**Avant Métré — Civil & Hydraulic Measurement Software** | *Python / PyQt*
-* Engineered desktop software to automate earthwork trenching, pipe bedding cut/fill, and structural concrete volume calculations for infrastructure BOQs.
-
-**WaterFit — Drinking Water Quality & Mineral Analysis Platform** | *Preact / Capacitor / Python*
-* Developed an ecosystem analyzing drinking water mineral compositions (pH, TDS, Ca²⁺, Mg²⁺, Na⁺, NO₃⁻) using OCR extraction (Tesseract.js).
-* Benchmarked water quality against WHO and EPA guidelines; created companion Python/CustomTkinter desktop admin linked to Firebase Firestore.
+## ACADEMIC & FIELD HYDRAULIC ENGINEERING STUDIES
+* **Drinking Water Distribution Network Design (EPANET 2.2):** Demographic demand projection, looped hydraulic balancing (1.5–4.5 bar), Hazen-Williams head-loss evaluation, pipeline and PRV sizing.
+* **Urban Sewerage, Stormwater Drainage, Reservoir & Artesian Well Studies:** Rational-method catchment hydrographs, gravity pipe sizing meeting self-cleansing velocity (0.6–3.0 m/s), longitudinal AutoCAD profiles; reservoir balancing/fire reserve sizing; and step-drawdown pumping-test analysis for submersible pump HMT/NPSH.
 
 ---
 
-## LEADERSHIP & SCIENTIFIC ACTIVITIES
-
-**President** — *Bernoulli Scientific Club for Hydraulics, Biskra University* | **2023 – 2025**
-* Led a dedicated team of 14 student members, organizing peer workshops on **EPANET** and GIS tools for engineering students.
-* Coordinated technical field visits for members to regional dams, municipal wastewater treatment plants (STEP), and water facilities.
-
-**Core Member** — *AutOptimus Robotics & Automation Club* | **2023**
-* **1st Place Winner — Summer Competition (Energy Security):** Awarded first prize for developing an energy-efficient automated engineering project.
-* Collaborated on embedded systems development, microcontroller programming (Arduino/ESP32), and sensor control logic.
-
----
-
-## LANGUAGES & CERTIFICATIONS
-
-* **Languages:** English (Level B2 — CEFR Upper Intermediate / Proficient for English-taught graduate programs), French (Fluent Technical & Academic), Arabic (Native).
-* **Certifications:** Huawei ICT Academy — Internet of Things (IoT Track).
+## LEADERSHIP, AWARDS, CERTIFICATIONS & LANGUAGES
+* **President — Bernoulli Scientific Club for Hydraulics** (UMK Biskra, 2023–2025): Led 14-member technical team; organized peer workshops on EPANET and GIS and field visits to dams and WWTPs.
+* **1st Place Winner — Summer Competition: Energy Security** (AutOptimus Robotics & Automation Club, 2023): First prize for an energy-efficient automated control system using Arduino/ESP32 sensors.
+* **Certifications & Academic Service:** CEIL English B2 Certificate (Oct 29, 2026, Univ. of Biskra) · Attestation de Formation Complémentaire (Univ. of Biskra, 2026) · Organizing Committee Member, *Documentary Research & Zotero Bibliographic Management Workshop* (UMK Biskra, Feb 2024).
+* **Languages:** Arabic (Native) · English (CEFR B2 Certified — Upper-Intermediate) · French (Technical & Academic Working Proficiency).
