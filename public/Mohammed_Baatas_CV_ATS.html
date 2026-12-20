@@ -7,7 +7,7 @@
   <style>
     @page {
       size: A4;
-      margin: 8.5mm 11.5mm;
+      margin: 12.5mm 14.5mm;
     }
 
     * {
@@ -18,24 +18,24 @@
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      font-size: 8.05pt;
-      line-height: 1.24;
-      color: #0f172a;
+      font-size: 9.15pt;
+      line-height: 1.4;
+      color: #1e293b;
       background-color: #f1f5f9;
-      padding: 14px;
+      padding: 18px;
       -webkit-font-smoothing: antialiased;
     }
 
     .toolbar {
       max-width: 210mm;
-      margin: 0 auto 10px auto;
+      margin: 0 auto 12px auto;
       display: flex;
       justify-content: space-between;
       align-items: center;
       background: #ffffff;
-      padding: 8px 14px;
+      padding: 9px 16px;
       border: 1px solid #cbd5e1;
-      border-radius: 4px;
+      border-radius: 6px;
     }
 
     .toolbar span {
@@ -56,7 +56,7 @@
     }
 
     .print-btn:hover {
-      background: #0284c7;
+      background: #0369a1;
     }
 
     .resume-paper {
@@ -64,43 +64,42 @@
       max-width: 210mm;
       margin: 0 auto;
       background: #ffffff;
-      padding: 8.5mm 11.5mm;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+      padding: 12.5mm 14.5mm;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
     }
 
     header {
       text-align: center;
-      margin-bottom: 5px;
-      padding-bottom: 4.5px;
-      border-bottom: 1.4px solid #0f172a;
+      margin-bottom: 12px;
+      padding-bottom: 9px;
+      border-bottom: 1.5px solid #0f172a;
     }
 
     h1 {
-      font-size: 16pt;
+      font-size: 18pt;
       font-weight: 800;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       color: #020617;
-      margin-bottom: 1.5px;
-    }
-
-    .subtitle {
-      font-size: 7.75pt;
-      font-weight: 700;
-      color: #0284c7;
-      text-transform: uppercase;
-      letter-spacing: 0.025em;
       margin-bottom: 3px;
     }
 
+    .subtitle {
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: #0369a1;
+      letter-spacing: 0.02em;
+      margin-bottom: 6px;
+    }
+
     .contact-line {
-      font-size: 7.65pt;
-      color: #334155;
+      font-size: 7.85pt;
+      color: #475569;
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 2px 6px;
-      line-height: 1.25;
+      gap: 2px 5px;
+      line-height: 1.38;
     }
 
     .contact-line a {
@@ -110,78 +109,105 @@
     }
 
     .sep {
-      color: #94a3b8;
+      color: #cbd5e1;
     }
 
     section {
-      margin-bottom: 4.5px;
+      margin-bottom: 11.5px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
     }
 
     h2 {
-      font-size: 8.4pt;
+      font-size: 9pt;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: #020617;
-      border-bottom: 1px solid #0f172a;
-      padding-bottom: 1px;
-      margin-bottom: 2.5px;
+      letter-spacing: 0.08em;
+      color: #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2.5px;
+      margin-bottom: 6px;
     }
 
     p.summary-text {
-      font-size: 7.9pt;
-      color: #1e293b;
-      text-align: justify;
-      line-height: 1.24;
+      font-size: 8.8pt;
+      color: #334155;
+      line-height: 1.42;
     }
 
     .entry {
-      margin-bottom: 3px;
+      margin-bottom: 7px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
     }
 
     .row {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 8px;
-      font-size: 8pt;
+      gap: 10px;
+      font-size: 8.85pt;
+      color: #020617;
     }
 
     .inst {
-      font-size: 7.8pt;
+      font-size: 8.4pt;
       font-style: italic;
-      color: #334155;
+      color: #475569;
     }
 
     .date {
-      font-size: 7.65pt;
+      font-size: 8.2pt;
       font-weight: 600;
-      color: #0f172a;
+      color: #334155;
       white-space: nowrap;
       font-variant-numeric: tabular-nums;
     }
 
+    .tech {
+      font-size: 8.1pt;
+      font-weight: 500;
+      color: #0369a1;
+      white-space: nowrap;
+    }
+
     ul {
-      margin: 1px 0 2px 13px;
+      margin: 2.5px 0 0 15px;
       padding: 0;
     }
 
     li {
-      font-size: 7.75pt;
-      color: #1e293b;
-      line-height: 1.22;
-      margin-bottom: 1px;
+      font-size: 8.6pt;
+      color: #334155;
+      line-height: 1.38;
+      margin-bottom: 2.5px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    li strong {
+      color: #0f172a;
     }
 
     .skill-group {
-      font-size: 7.75pt;
-      color: #1e293b;
-      line-height: 1.23;
-      margin-bottom: 1.5px;
+      font-size: 8.6pt;
+      color: #334155;
+      line-height: 1.4;
+      margin-bottom: 3.5px;
+    }
+
+    .skill-group:last-child {
+      margin-bottom: 0;
     }
 
     .skill-group strong {
-      color: #020617;
+      color: #0f172a;
     }
 
     @media print {
@@ -205,16 +231,16 @@
 </head>
 <body>
   <div class="toolbar">
-    <span>Mohammed BAATAS — Official ATS Curriculum Vitae (English · 1-Page A4)</span>
+    <span>Mohammed BAATAS — Curriculum Vitae (English · 1-Page A4)</span>
     <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
   </div>
 
   <div class="resume-paper">
     <header>
       <h1>Mohammed BAATAS</h1>
-      <div class="subtitle">Hydraulic &amp; Water Resources Engineer · Industrial SCADA &amp; Digital Twin Developer · LARHYSS Lab</div>
+      <div class="subtitle">Water &amp; Sanitation Engineering (M2) · Hydraulic Modeling &amp; Hydroinformatics · LARHYSS Lab</div>
       <div class="contact-line">
-        <span>Biskra / Algiers, Algeria</span>
+        <span>Biskra, Algeria</span>
         <span class="sep">|</span>
         <span>+213 655 74 85 13</span>
         <span class="sep">|</span>
@@ -222,7 +248,7 @@
         <span class="sep">|</span>
         <span><a href="mailto:mohamedbaatas@gmail.com">mohamedbaatas@gmail.com</a></span>
       </div>
-      <div class="contact-line" style="margin-top: 1.5px;">
+      <div class="contact-line" style="margin-top: 2px;">
         <span>ORCID: <a href="https://orcid.org/0009-0009-0916-542X" target="_blank" rel="noopener noreferrer">0009-0009-0916-542X</a></span>
         <span class="sep">|</span>
         <span><a href="https://www.linkedin.com/in/mohamedbaatas" target="_blank" rel="noopener noreferrer">linkedin.com/in/mohamedbaatas</a></span>
@@ -234,9 +260,9 @@
     </header>
 
     <section>
-      <h2>Academic Profile &amp; Research Focus</h2>
+      <h2>Profile</h2>
       <p class="summary-text">
-        Master's candidate in <em>Water &amp; Sanitation Services Management and Engineering</em> (<strong>Master 2, expected July 2027</strong>) at Mohamed Khider University of Biskra (B.S. in Hydraulic Engineering, 2025). Combines numerical hydraulic modeling (<strong>EPANET 2.2</strong>, <strong>PC-SWMM</strong>, AutoCAD, GIS) and hydrochemical laboratory work (<strong>LARHYSS Research Laboratory</strong>) with modular industrial SCADA architecture (<strong>ANSI/ISA-101 &amp; 18.2</strong>), <strong>Python/PyQt6</strong>, and physics-informed soft-sensing for arid-region and municipal water infrastructure.
+        Master 2 candidate in <em>Water &amp; Sanitation Services Management and Engineering</em> at Mohamed Khider University of Biskra (expected July 2027), with a B.S. in Hydraulic Engineering (2025). Focused on hydraulic modeling, water quality research at LARHYSS Lab, and Python engineering software.
       </p>
     </section>
 
@@ -244,128 +270,109 @@
       <h2>Education</h2>
       <div class="entry">
         <div class="row">
-          <span><strong>Master of Science (M.S.) in Water &amp; Sanitation Services Management and Engineering</strong> (M2 Ongoing)</span>
+          <span><strong>M.S. in Water &amp; Sanitation Services Management and Engineering</strong> (M2 Ongoing)</span>
           <span class="date">Oct 2025 – Jul 2027 (Exp.)</span>
         </div>
         <div class="row">
-          <span class="inst">Mohamed Khider University of Biskra, Algeria — Dept. of Civil Engineering &amp; Hydraulics (LARHYSS Lab)</span>
-          <span class="date">M1 Avg: 13.40/20 (60 ECTS)</span>
+          <span class="inst">Mohamed Khider University of Biskra — Dept. of Civil Engineering &amp; Hydraulics (LARHYSS Lab)</span>
         </div>
         <ul>
-          <li><strong>Arrêté 1275 Startup-Thesis Track:</strong> <em>Intelligent System for WWTP Management – Case of El Kantara (Biskra)</em>, supervised by Pr. Toufik Masmoudi alongside a 14-parameter field/lab water-quality campaign (LARHYSS / CRSTRA).</li>
-          <li><strong>Core Focus:</strong> Urban drinking water distribution management, municipal wastewater treatment kinetics, pumping energy efficiency, and hydraulic asset management.</li>
+          <li><strong>Thesis (Arrêté 1275 Track):</strong> <em>Intelligent System for WWTP Management – Case of El Kantara (Biskra)</em>, supervised by Pr. Toufik Masmoudi, coupled with a 14-parameter field and laboratory water-quality campaign (LARHYSS / CRSTRA).</li>
         </ul>
       </div>
 
       <div class="entry">
         <div class="row">
-          <span><strong>Bachelor of Science (B.S.) in Hydraulic Engineering</strong> — National Recruitment Track (180 ECTS)</span>
+          <span><strong>B.S. in Hydraulic Engineering</strong></span>
           <span class="date">Sep 2022 – Jul 2025</span>
         </div>
         <div class="row">
           <span class="inst">Mohamed Khider University of Biskra, Algeria</span>
         </div>
-        <ul>
-          <li>Fluid Mechanics, Pressurized &amp; Open-Channel Hydraulics, Surface Hydrology, Hydrogeology, Dams, and Quantity Takeoff (Métré).</li>
-        </ul>
       </div>
     </section>
 
     <section>
-      <h2>Technical &amp; Computational Skills</h2>
+      <h2>Technical Skills</h2>
       <div class="skill-group">
-        <strong>Hydraulic Modeling &amp; Civil Engineering:</strong> EPANET 2.2, PC-SWMM, Pressurized Pipe Hydraulics (Hazen-Williams, Darcy-Weisbach), Water Distribution Networks (AEP), Sewerage &amp; Stormwater Drainage, Reservoir Sizing, Pump Sizing (HMT, NPSH), Quantity Takeoff (BOQ / Métré).
+        <strong>Hydraulic &amp; Civil Engineering:</strong> EPANET 2.2, PC-SWMM, AutoCAD, QGIS, ArcGIS, Water Distribution (AEP), Urban Drainage, Reservoir &amp; Pump Sizing (HMT, NPSH), Quantity Takeoff (BOQ / Métré).
       </div>
       <div class="skill-group">
-        <strong>Industrial SCADA &amp; Embedded Systems:</strong> ANSI/ISA-101.01 HMI, ANSI/ISA-18.2 Alarm Management, Decoupled TCP / NDJSON Telemetry Bus, Modbus TCP/IP, SQLite Historian, Arduino / ESP32 Sensor Control.
+        <strong>Programming &amp; Software:</strong> Python 3.11+ (PyQt6, NumPy, SciPy, Pandas, Scikit-Learn), JavaScript / React / Preact / Capacitor, SQLite, Firebase Firestore.
       </div>
       <div class="skill-group">
-        <strong>Programming, Data Science &amp; GIS:</strong> Python 3.11+ (PyQt6, PyQtGraph, NumPy, SciPy, Pandas, Scikit-Learn, CustomTkinter), JavaScript / React / Preact / Capacitor, SQLite, Firebase Firestore, AutoCAD, ArcGIS, QGIS.
+        <strong>Supervision &amp; Instrumentation:</strong> SCADA HMI &amp; Alarm Design (ANSI/ISA-101, ISA-18.2), Modbus TCP/IP, Telemetry, Arduino / ESP32.
       </div>
     </section>
 
     <section>
-      <h2>Flagship Engineering Software &amp; Research Outputs</h2>
+      <h2>Engineering Software &amp; Research Projects</h2>
       <div class="entry">
         <div class="row">
-          <span><strong>HydroTwin SCADA — Universal Modular WWTP SCADA &amp; AI Management Platform</strong></span>
-          <span class="date">Python 3.11+ / PyQt6 / TCP / Scikit-Learn</span>
+          <span><strong>HydroTwin SCADA</strong> — Modular WWTP Supervision &amp; Digital Twin Platform</span>
+          <span class="tech">Python / PyQt6 / Scikit-Learn</span>
         </div>
         <ul>
-          <li>Architected decoupled two-app industrial platform (Field/PLC Digital Twin Simulator &harr; 1 Hz TCP Bus Port 5050 with 3.5s <code>COMM LOSS</code> watchdog &harr; ISA-101 Control Room HMI) covering <strong>11 WWTP technologies</strong> and <strong>26 modular unit operations</strong>.</li>
-          <li>Implemented 4-step Site Commissioning Wizard, ISA-18.2 alarm lifecycle (P1/P2/P3, 4h shelving), LIMS, and auxiliary physics-informed soft-sensor (BOD<sub>5</sub> &le; 0.85 &times; COD, online physical sensors only, KS drift check); joint ONDA IP planned.</li>
+          <li>Built a decoupled digital-twin simulator and ISA-101/18.2 SCADA interface covering <strong>11 WWTP technologies</strong> and <strong>26 unit operations</strong>.</li>
+          <li>Integrated site commissioning, LIMS logging, and a physics-constrained water-quality soft-sensor; joint ONDA IP planned.</li>
         </ul>
       </div>
 
       <div class="entry">
         <div class="row">
-          <span><strong>WaterFit v2.0 — Hydrochemical &amp; Clinical Drinking Water Decision-Support Platform</strong></span>
-          <span class="date">Preact / Capacitor / Python / Firestore</span>
+          <span><strong>WaterFit v2.0</strong> — Drinking Water Hydrochemical &amp; Clinical Benchmarking Platform</span>
+          <span class="tech">Preact / Python / Firestore</span>
         </div>
         <ul>
-          <li>Curated <strong>54 Algerian bottled water brands</strong> (11 mineral parameters) and built a deterministic <strong>13-condition clinical suitability engine</strong> (WHO, US EPA &amp; Algerian standards) across an offline-first PWA/Android app (Tesseract.js OCR) and Python/CustomTkinter admin console synced via Firebase Firestore (audited security rules).</li>
-          <li>Developed reproducible Python hydrochemical pipeline (Piper, Gibbs, IBE%, US EPA HQ/HI; <strong>702/702</strong> Python–JS parity); <strong>ONDA</strong> copyright deposit dossier prepared; sole-author manuscript <em>in preparation</em> for <em>AQUA — IWA Publishing</em> (bilingual SUS study ongoing).</li>
+          <li>Built an offline-first PWA/Android app (OCR) and Python admin console evaluating <strong>54 Algerian bottled water brands</strong> across <strong>13 clinical profiles</strong> (WHO, US EPA &amp; Algerian standards).</li>
+          <li>Developed a reproducible hydrochemical analysis pipeline (Piper, Gibbs, IBE%, US EPA HQ/HI); ONDA deposit dossier prepared and sole-author manuscript <em>in preparation</em> (<em>AQUA — IWA Publishing</em>).</li>
         </ul>
       </div>
 
       <div class="entry">
         <div class="row">
-          <span><strong>Avant Métré — Civil &amp; Hydraulic Quantity Takeoff Software</strong></span>
-          <span class="date">Python / PyQt6 / SQLite</span>
+          <span><strong>Avant Métré</strong> — Hydraulic &amp; Civil Quantity Takeoff Tool</span>
+          <span class="tech">Python / PyQt6 / SQLite</span>
         </div>
         <ul>
-          <li>Automated earthwork trenching, pipe bedding cut/fill, and structural concrete volume calculations for civil and hydraulic infrastructure Bills of Quantities (BOQs / Avant-Métré).</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Academic &amp; Field Hydraulic Engineering Studies</h2>
-      <div class="entry">
-        <div class="row">
-          <span><strong>Drinking Water Distribution Network Design (EPANET 2.2)</strong></span>
-          <span class="date">Academic Design Study</span>
-        </div>
-        <ul>
-          <li>Demographic demand projection, looped hydraulic balancing (1.5–4.5 bar), Hazen-Williams head-loss evaluation, pipeline and PRV sizing.</li>
-        </ul>
-      </div>
-      <div class="entry">
-        <div class="row">
-          <span><strong>Urban Sewerage, Stormwater Drainage, Reservoir &amp; Artesian Well Studies</strong></span>
-          <span class="date">PC-SWMM / AutoCAD / Field Studies</span>
-        </div>
-        <ul>
-          <li>Rational-method catchment hydrographs, gravity pipe sizing meeting self-cleansing velocity (0.6–3.0 m/s), longitudinal AutoCAD profiles; reservoir balancing/fire reserve sizing; and step-drawdown pumping-test analysis for submersible pump HMT/NPSH.</li>
+          <li>Desktop tool automating earthwork trenching, pipe bedding cut/fill, and concrete BOQ calculations for water infrastructure.</li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>Leadership, Awards, Certifications &amp; Languages</h2>
+      <h2>Hydraulic Design &amp; Field Studies</h2>
+      <ul>
+        <li><strong>Drinking Water Distribution Network (EPANET 2.2):</strong> Demographic demand projection, looped pressure balancing (1.5–4.5 bar), Hazen-Williams head-loss analysis, and pipe/PRV sizing.</li>
+        <li><strong>Drainage, Storage &amp; Groundwater Studies (PC-SWMM / AutoCAD):</strong> Catchment hydrographs, gravity sewer sizing (0.6–3.0 m/s), longitudinal profiles, municipal reservoir sizing, and pumping-test HMT/NPSH analysis.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Leadership, Certifications &amp; Languages</h2>
       <div class="entry">
         <div class="row">
-          <span><strong>President — Bernoulli Scientific Club for Hydraulics</strong> (UMK Biskra · 14-member technical team)</span>
+          <span><strong>President — Bernoulli Scientific Club for Hydraulics</strong> (UMK Biskra · 14 members)</span>
           <span class="date">2023 – 2025</span>
         </div>
         <ul>
-          <li>Organized peer technical workshops on EPANET and GIS, and coordinated technical field visits to regional dams and municipal WWTPs.</li>
+          <li>Organized peer EPANET/GIS workshops and technical field visits to regional dams and municipal WWTPs.</li>
         </ul>
       </div>
       <div class="entry">
         <div class="row">
-          <span><strong>1st Place Winner — Summer Competition: Energy Security</strong> (AutOptimus Robotics &amp; Automation Club)</span>
+          <span><strong>1st Place — Summer Engineering Competition: Energy Security</strong> (AutOptimus Club)</span>
           <span class="date">2023</span>
         </div>
         <ul>
-          <li>Awarded first prize for designing an energy-efficient automated control system using Arduino/ESP32 sensors and embedded logic.</li>
+          <li>Designed an energy-efficient automated control system using Arduino/ESP32 sensors.</li>
         </ul>
       </div>
-      <div class="skill-group" style="margin-top: 2px;">
-        <strong>Certifications &amp; Academic Service:</strong> CEIL English B2 Certificate (Oct 29, 2026, Univ. of Biskra) · Attestation de Formation Complémentaire (Univ. of Biskra, 2026) · Organizing Committee Member, <em>Documentary Research &amp; Zotero Bibliographic Management Workshop</em> (UMK Biskra, Feb 2024).
+      <div class="skill-group" style="margin-top: 6px;">
+        <strong>Certifications &amp; Service:</strong> CEIL English B2 Certificate (UMK Biskra, Oct 2026) · Organizing Committee Member, <em>Documentary Research &amp; Zotero Bibliographic Management Workshop</em> (UMK Biskra, Feb 2024).
       </div>
       <div class="skill-group">
-        <strong>Languages:</strong> Arabic (Native) · English (CEFR B2 Certified — Upper-Intermediate, graduate research ready) · French (Technical &amp; Academic Working Proficiency).
+        <strong>Languages:</strong> Arabic (Native) · English (CEFR B2 Certified) · French (Working Proficiency).
       </div>
     </section>
   </div>
