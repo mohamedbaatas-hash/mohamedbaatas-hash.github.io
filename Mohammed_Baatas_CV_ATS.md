@@ -32,11 +32,11 @@ Master 2 candidate in *Water & Sanitation Services Management and Engineering* a
 
 **HydroTwin SCADA** — Modular WWTP Supervision & Digital Twin Platform | *Python / PyQt6 / Scikit-Learn*
 * Built a decoupled digital-twin simulator and ISA-101/18.2 SCADA interface covering **11 WWTP technologies** and **26 unit operations**.
-* Integrated site commissioning, LIMS logging, and a physics-constrained water-quality soft-sensor; joint ONDA IP planned.
+* Integrated site commissioning, LIMS logging, and a physics-constrained water-quality soft-sensor; jointly submitted at ONDA (Dec 2026).
 
 **WaterFit v2.0** — Drinking Water Hydrochemical & Clinical Benchmarking Platform | *Preact / Python / Firestore*
 * Built an offline-first PWA/Android app (OCR) and Python admin console evaluating **54 Algerian bottled water brands** across **13 clinical profiles** (WHO, US EPA & Algerian standards).
-* Developed a reproducible hydrochemical analysis pipeline (Piper, Gibbs, IBE%, US EPA HQ/HI); ONDA deposit dossier prepared and sole-author manuscript *in preparation* (*AQUA — IWA Publishing*).
+* Developed a reproducible hydrochemical analysis pipeline (Piper, Gibbs, IBE%, US EPA HQ/HI); submitted at ONDA (Dec 2026) and sole-author manuscript *in preparation* (*AQUA — IWA Publishing*).
 
 **Avant Métré** — Hydraulic & Civil Quantity Takeoff Tool | *Python / PyQt6 / SQLite*
 * Desktop tool automating earthwork trenching, pipe bedding cut/fill, and concrete BOQ calculations for water infrastructure.

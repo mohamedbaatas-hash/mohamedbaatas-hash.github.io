@@ -182,17 +182,17 @@ export const FLUIDEV_SOFTWARE = [
     subtitle: "Hydrochemical & Clinical Drinking Water Decision-Support Platform",
     subtitleAr: "منظومة تحليل هيدروكيميائي وسريري لجودة مياه الشرب (WaterFit v2.0)",
     stack: ["Preact", "Capacitor", "Python (CustomTkinter)", "Firebase Firestore", "Tesseract.js OCR"],
-    description: "Offline-first multi-platform ecosystem backed by a curated hydrochemical dataset of 54 Algerian bottled water brands (11 mineral parameters) and a deterministic 13-condition clinical decision engine calibrated to WHO, US EPA, and Algerian standards. ONDA software deposit dossier prepared; sole-author research manuscript in preparation (AQUA — IWA Publishing).",
-    descriptionAr: "منظومة أوفلاين متكاملة (PWA/أندرويد + برنامج إدارة مكتبي ببايثون) مبنية على قاعدة هيدروكيميائية منقّحة لـ 54 علامة مياه معبأة جزائرية ومحرك قرار سريري لـ 13 حالة صحية وفق معايير WHO وUS EPA والتشريع الجزائري. ملف إيداع ONDA جاهز ومقال علمي منفرد قيد التحضير لمجلة AQUA (IWA Publishing).",
+    description: "Offline-first multi-platform ecosystem backed by a curated hydrochemical dataset of 54 Algerian bottled water brands (11 mineral parameters) and a deterministic 13-condition clinical decision engine calibrated to WHO, US EPA, and Algerian standards. Software copyright submitted at ONDA (Dec 2026); sole-author research manuscript in preparation (AQUA — IWA Publishing).",
+    descriptionAr: "منظومة أوفلاين متكاملة (PWA/أندرويد + برنامج إدارة مكتبي ببايثون) مبنية على قاعدة هيدروكيميائية منقّحة لـ 54 علامة مياه معبأة جزائرية ومحرك قرار سريري لـ 13 حالة صحية وفق معايير WHO وUS EPA والتشريع الجزائري. تم إيداع حقوق البرمجية لدى ONDA (ديسمبر 2026)، ومقال علمي منفرد قيد التحضير لمجلة AQUA (IWA Publishing).",
     features: [
       "Evaluates 54 Algerian bottled water brands across 13 clinical suitability profiles (infant, hypertension, renal, stones, reflux) with 702/702 exact Python–JS verification parity.",
       "Extracts mineral profiles (pH, TDS, Ca²⁺, Mg²⁺, Na⁺, NO₃⁻) via client-side OCR (Tesseract.js) alongside a reproducible Python hydrochemical pipeline (Piper, Gibbs, IBE%, US EPA HQ/HI).",
-      "Includes a Python/CustomTkinter curation console synced to Firebase Firestore with audited security rules; ONDA deposit dossier prepared."
+      "Includes a Python/CustomTkinter curation console synced to Firebase Firestore with audited security rules; software copyright submitted at ONDA (Dec 2026)."
     ],
     featuresAr: [
       "تقييم 54 علامة مياه معبأة جزائرية عبر 13 حالة صحية وسريرية (الرضّع، ارتفاع الضغط، القصور الكلوي، الحصى، الارتجاع) بتطابق حسابي تام 702/702 بين Python وJavaScript.",
       "استخراج جداول المعادن عبر OCR محلي (Tesseract.js) إلى جانب خط تحليل هيدروكيميائي قابل للتكرار (Piper، Gibbs، IBE%، US EPA HQ/HI).",
-      "تطبيق إدارة مكتبي ببايثون متصل بقاعدة Firebase Firestore بقواعد أمان مدقّقة، مع ملف إيداع ONDA جاهز."
+      "تطبيق إدارة مكتبي ببايثون متصل بقاعدة Firebase Firestore بقواعد أمان مدقّقة، مع إيداع رسمي لدى ONDA (ديسمبر 2026)."
     ],
     impact: "Bridges drinking water hydrochemistry with deterministic clinical decision support and reproducible research."
   },
